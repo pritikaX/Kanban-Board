@@ -74,3 +74,7 @@ This project helped me practice:
 Pritika Singh
 
 GitHub: https://github.com/pritikaX
+
+## Live Demo
+
+https://kanban-board-chi-kohl.vercel.app
